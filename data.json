@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1776178479077,
+    "sessionId": "session_1776178387370_5",
+    "status": "COMPLETED",
+    "answers": [
+      {
+        "questionId": 1,
+        "answer": 4
+      },
+      {
+        "questionId": 2,
+        "answer": 4
+      },
+      {
+        "questionId": 3,
+        "answer": 4
+      },
+      {
+        "questionId": 4,
+        "answer": 10
+      },
+      {
+        "questionId": 5,
+        "answer": "good"
+      }
+    ]
+  }
+]
